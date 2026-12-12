@@ -1,0 +1,27 @@
+{
+  "nodes": {
+    "preservation": {
+      "locked": {
+        "lastModified": 1796753872,
+        "narHash": "sha256-tIALQRc7vXNibZ4mr7POgERoaUHwVgI9MEsv9sx32CA=",
+        "owner": "DaniD3v",
+        "repo": "preservation",
+        "rev": "729371e3309dd29312393d31ddd8102103d4e413",
+        "type": "github"
+      },
+      "original": {
+        "owner": "DaniD3v",
+        "ref": "mount-unit-config",
+        "repo": "preservation",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "preservation": "preservation"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
